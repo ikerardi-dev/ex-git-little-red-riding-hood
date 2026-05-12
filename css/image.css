@@ -1,0 +1,90 @@
+/* =============================================
+   CAPERUCITA ROJA — Estilos
+   ============================================= */
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: #fff8f6;
+  color: #2b1611;
+}
+
+
+/* ── HEADER ── */
+
+.header {
+  position: fixed;        /* se queda fijo arriba al hacer scroll */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(255, 248, 246, 0.85);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 1px 6px rgba(78, 52, 46, 0.12);
+  z-index: 100;           /* que quede por encima de todo */
+}
+
+/* Caja interior que centra y separa los elementos */
+.header-contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 16px 64px;
+}
+
+/* Título izquierda */
+.header-titulo {
+  font-family: "Libre Caslon Text", serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #af101a;
+  white-space: nowrap;
+}
+
+/* Navegación */
+.header-nav {
+  display: flex;
+  gap: 32px;
+}
+
+/* Cada enlace del menú */
+.header-enlace {
+  font-family: "Libre Caslon Text", serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #5b403d;
+  text-decoration: none;
+  padding-bottom: 4px;
+  transition: color 0.2s;
+}
+
+.header-enlace:hover {
+  color: #af101a;
+}
+
+/* Enlace activo (el de la página actual) — subrayado rojo */
+.header-enlace--activo {
+  color: #af101a;
+  border-bottom: 2px solid #af101a;
+}
+
+/* Icono libro derecha */
+.header-icono {
+  font-size: 22px;
+}
+
+
+/* ── MAIN ── */
+
+/* Empuja el contenido para que no quede tapado por el header fijo */
+.main {
+  margin-top: 70px;
+  padding: 40px 64px;
+}
