@@ -18,7 +18,7 @@ body {
 
 /* ── HEADER ── */
 
-.header {
+.site-header {
   position: fixed;        /* se queda fijo arriba al hacer scroll */
   top: 0;
   left: 0;
@@ -30,7 +30,7 @@ body {
 }
 
 /* Caja interior que centra y separa los elementos */
-.header-contenedor {
+.header-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -40,7 +40,7 @@ body {
 }
 
 /* Título izquierda */
-.header-titulo {
+.header-title {
   font-family: "Libre Caslon Text", serif;
   font-size: 22px;
   font-weight: 700;
@@ -55,7 +55,7 @@ body {
 }
 
 /* Cada enlace del menú */
-.header-enlace {
+.nav-link {
   font-family: "Libre Caslon Text", serif;
   font-size: 18px;
   font-weight: 600;
