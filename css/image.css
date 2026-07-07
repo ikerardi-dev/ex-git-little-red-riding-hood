@@ -77,3 +77,44 @@ body {
   margin-top: 70px;
   padding: 40px 64px;
 }
+
+/* ── STORY CARD / TEXTURA ── */
+.story-card {
+  box-shadow: 0 4px 20px rgba(78, 52, 46, 0.15);
+}
+.parchment-texture {
+  background-image: radial-gradient(circle at 1px 1px, rgba(175, 16, 26, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* ── CAPTION DE IMAGEN ── */
+.caption {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+}
+
+/* ── SEPARADOR DE CAPÍTULOS ── */
+
+.chapter-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 40px 0;
+  position: relative;
+}
+
+.chapter-divider::before,
+.chapter-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: #8f6f6c;
+  opacity: 0.3;
+}
+
+.chapter-divider .material-symbols-outlined {
+  margin: 0 16px;
+  color: #af101a;
+  font-size: 20px;
+}
