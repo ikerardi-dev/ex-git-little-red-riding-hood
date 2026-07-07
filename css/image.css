@@ -118,3 +118,50 @@ body {
   color: #af101a;
   font-size: 20px;
 }
+
+/* ── FOOTER ── */
+
+.site-footer {
+  background-color: #ffe9e4;
+  border-top: 1px solid rgba(143, 111, 108, 0.2);
+}
+
+.footer-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-title {
+  font-family: "Libre Caslon Text", serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #4d6453;
+}
+
+.footer-subtitle {
+  font-size: 12px;
+  color: #5b403d;
+  opacity: 0.7;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-link {
+  font-size: 14px;
+  color: #5b403d;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-link:hover {
+  color: #af101a;
+}
